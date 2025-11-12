@@ -105,8 +105,6 @@ make install LIBP=D:/MinGW
 
                     GNU GENERAL PUBLIC LICENSE
                        Version 2, June 1991
+  
 
-## 联系方式  
-
-Lamdonn@163.com  
 
