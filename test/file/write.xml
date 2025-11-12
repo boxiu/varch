@@ -1,0 +1,5 @@
+<root>
+	<name>xml parser</name>
+	<description>This is a C language version of xml parser.</description>
+	<license>GPL3.0</license>
+</root>

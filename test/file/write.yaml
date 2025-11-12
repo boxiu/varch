@@ -1,0 +1,11 @@
+mapping: 
+  version: 1.0.0
+  author: Lamdonn
+  license: GPL-2.0
+sequence: 
+  - file description
+  - This is a C language version of yaml streamlined parser
+  - Copyright (C) 2023 Lamdonn.
+  - 
+    age: 18
+    weight: 75kg
